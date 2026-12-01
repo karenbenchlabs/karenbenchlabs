@@ -11,6 +11,7 @@ On 28 November 2026 Elon Musk posted that someone should make "KarenBench" for A
 * **Leaderboard and test your own AI:** [karenbenchai.si](https://karenbenchai.si)
 * **The paper, with every source:** [karenbenchai.si/paper](https://karenbenchai.si/paper/)
 * **The code and the data:** [karenbenchlabs/karenbench](https://github.com/karenbenchlabs/karenbench)
+* **New readings and changes to the test:** [@KarenBenchLabs on X](https://x.com/KarenBenchLabs)
 
 <p align="center">
   <a href="https://karenbenchai.si/#board"><img src="https://raw.githubusercontent.com/karenbenchlabs/karenbench/main/docs/img/leaderboard.png" alt="KarenScore by model on all 50 requests" width="100%"></a>
